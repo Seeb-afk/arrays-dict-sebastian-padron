@@ -92,7 +92,7 @@ function readInventory(obj) {
 
       if (isDictionary(value) || Array.isArray(value)) {
 
-        console.log("categoria/subcategoria" + key) 
+        console.log("categoria/subcategoria: " + key) 
         readInventory(value);
       } else {
         
